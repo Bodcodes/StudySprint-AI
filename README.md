@@ -1,0 +1,6 @@
+# StudySprint AI 3.0 development preview
+Open index.html via HTTPS hosting (e.g. GitHub Pages) for service worker and PWA. The separate tablet HTML embeds all scripts and CSS. Export your old complete backup before upgrading; local file origins may not share storage. No external dependencies.
+
+New tools: revision schedule, assignments, mock tests, dependency pairs, formula vault, optional wellbeing, digital twin, priority and daily plan suggestions, calendar/CSV exports, theme controls, sidebar pin/hide, year labels, onboarding, storage estimate and session-only undo for nonattachment records.
+
+Limitations: automatic cloud synchronization not configured; manual backup transfer only. Year labels are not isolated archives. Dashboard supports hiding top-level sections, not resizing/reordering. Revision plans are manually initiated. Time-of-day concentration analysis is not available. Deadline conflicts currently compare exam and assignment dates. Planned time includes all scheduled activities. Undo excludes attachments and is lost on reload. Backup validation inherited from v2 and is not comprehensive. Existing v2 limitations remain. PWA installation and browser storage depend on browser support. JavaScript syntax checked; full browser and regression testing pending.
